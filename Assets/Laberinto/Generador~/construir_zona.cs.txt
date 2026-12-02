@@ -1,0 +1,62 @@
+using UnityEngine; using UnityEditor; using UnityEditor.SceneManagement; using System.Collections.Generic;
+string only = "__ZONE__";
+string planPath = "Assets/Laberinto/Generador~/plan.txt";  // ejecutar con: unity command "script eval" --code "<este archivo>" (cambia __ZONE__ por RUI, CAT, CAL, INF o BOX)
+var root = GameObject.Find("Laberinto");
+var folder = "Assets/Laberinto/Materiales_Laberinto/";
+var mats = new Dictionary<string, Material> {
+  {"RUI", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Ruinas.mat")},
+  {"CAT", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Catacumbas.mat")},
+  {"CAL", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Calabozos.mat")},
+  {"INF", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Infierno.mat")} };
+var prefabs = new Dictionary<string, GameObject>();
+var groups = new Dictionary<string, Transform>();
+System.Func<string, Transform> group = path => {
+  Transform t;
+  if (groups.TryGetValue(path, out t)) return t;
+  t = root.transform;
+  foreach (var part in path.Split('/')) {
+    var c = t.Find(part);
+    if (c == null) { var g = new GameObject(part); g.isStatic = true; g.transform.SetParent(t, false); c = g.transform; }
+    t = c;
+  }
+  groups[path] = t; return t;
+};
+System.Func<string, float> F = s => float.Parse(s, System.Globalization.CultureInfo.InvariantCulture);
+int placed = 0, boxes = 0;
+foreach (var line in System.IO.File.ReadAllLines(planPath)) {
+  if (line.Length == 0) continue;
+  var f = line.Split('|');
+  if (f[0] == "P") {
+    if (f[3] != only) continue;
+    GameObject pf;
+    if (!prefabs.TryGetValue(f[1], out pf)) { pf = AssetDatabase.LoadAssetAtPath<GameObject>(f[1]); prefabs[f[1]] = pf; }
+    var go = (GameObject)PrefabUtility.InstantiatePrefab(pf, group(f[2]));
+    var t = new Vector3(F(f[4]), F(f[5]), F(f[6]));
+    var rot = Quaternion.Euler(F(f[7]), F(f[8]), F(f[9]));
+    var s = new Vector3(F(f[10]), F(f[11]), F(f[12]));
+    var a = new Vector3(F(f[13]), F(f[14]), F(f[15]));
+    go.transform.rotation = rot;
+    go.transform.localScale = s;
+    go.transform.position = t - rot * Vector3.Scale(s, a);
+    go.name = f[16];
+    var zm = mats[f[3]];
+    foreach (var r in go.GetComponentsInChildren<Renderer>()) {
+      var ms = r.sharedMaterials; bool ch = false;
+      for (int k = 0; k < ms.Length; k++) if (ms[k] != null && ms[k].name.StartsWith("PolygonDungeonRealms_Mat_0")) { ms[k] = zm; ch = true; }
+      if (ch) r.sharedMaterials = ms;
+    }
+    foreach (var tr in go.GetComponentsInChildren<Transform>()) tr.gameObject.isStatic = true;
+    placed++;
+  } else if (f[0] == "B") {
+    if (only != "BOX") continue;
+    var g = new GameObject(f[9] + "_Col");
+    g.transform.SetParent(group(f[1]), false);
+    g.transform.position = new Vector3(F(f[2]), F(f[3]), F(f[4]));
+    g.transform.rotation = Quaternion.Euler(0, F(f[5]), 0);
+    g.AddComponent<BoxCollider>().size = new Vector3(F(f[6]), F(f[7]), F(f[8]));
+    g.isStatic = true; boxes++;
+  }
+}
+var sc = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+EditorSceneManager.MarkSceneDirty(sc); EditorSceneManager.SaveScene(sc);
+return only + ": piezas=" + placed + " colisiones=" + boxes;

@@ -1,0 +1,74 @@
+using UnityEngine; using UnityEditor; using UnityEditor.SceneManagement; using System.Collections.Generic;
+string planPath = "Assets/Laberinto/Generador~/decoracion_plan.txt";  // ejecutar con: unity command "script eval" --code "<este archivo>"
+var root = GameObject.Find("Laberinto");
+var old = root.transform.Find("Decoracion"); if (old) Object.DestroyImmediate(old.gameObject);
+var cols = root.transform.Find("Colisiones_Muros").gameObject; cols.SetActive(false);
+Physics.SyncTransforms();
+var folder = "Assets/Laberinto/Materiales_Laberinto/";
+var mats = new Dictionary<string, Material> {
+  {"RUI", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Ruinas.mat")}, {"CAT", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Catacumbas.mat")},
+  {"CAL", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Calabozos.mat")}, {"INF", AssetDatabase.LoadAssetAtPath<Material>(folder + "M_Lab_Infierno.mat")} };
+var fire = AssetDatabase.LoadAssetAtPath<GameObject>(AssetDatabase.GUIDToAssetPath(AssetDatabase.FindAssets("FX_Fire_Small_01 t:Prefab")[0]));
+var prefabs = new Dictionary<string, GameObject>(); var groups = new Dictionary<string, Transform>();
+System.Func<string, Transform> group = path => { Transform t; if (groups.TryGetValue(path, out t)) return t; t = root.transform;
+  foreach (var part in path.Split('/')) { var c = t.Find(part); if (c == null) { var g = new GameObject(part); g.transform.SetParent(t, false); c = g.transform; } t = c; }
+  groups[path] = t; return t; };
+System.Func<string, float> F = s => float.Parse(s, System.Globalization.CultureInfo.InvariantCulture);
+System.Func<Transform, string, bool> under = (t, key) => { while (t != null) { if (t.name == key || t.name.StartsWith(key)) return true; t = t.parent; } return false; };
+// raycast que solo acepta superficies de la estructura del laberinto
+System.Func<Vector3, Vector3, float, string[], RaycastHit?> hit = (o, d, dist, keys) => {
+  var hs = Physics.RaycastAll(o, d, dist, ~0, QueryTriggerInteraction.Ignore); RaycastHit? best = null;
+  foreach (var h in hs) { bool ok = false; foreach (var k in keys) if (under(h.collider.transform, k)) ok = true;
+    if (ok && (best == null || h.distance < best.Value.distance)) best = h; }
+  return best; };
+System.Func<string, string, GameObject> make = (path, grp) => { GameObject pf; if (!prefabs.TryGetValue(path, out pf)) { pf = AssetDatabase.LoadAssetAtPath<GameObject>(path); prefabs[path] = pf; }
+  return (GameObject)PrefabUtility.InstantiatePrefab(pf, group(grp)); };
+System.Action<GameObject, string, string> finish = (go, col, mat) => {
+  if (col == "0") foreach (var c in go.GetComponentsInChildren<Collider>()) Object.DestroyImmediate(c);
+  if (mat != "-") foreach (var r in go.GetComponentsInChildren<Renderer>()) { var ms = r.sharedMaterials; for (int k = 0; k < ms.Length; k++) if (ms[k] && ms[k].name.StartsWith("PolygonDungeonRealms_Mat_0")) ms[k] = mats[mat]; r.sharedMaterials = ms; }
+  foreach (var tr in go.GetComponentsInChildren<Transform>()) tr.gameObject.isStatic = true; };
+var floorKeys = new[] { "Suelos", "Base_Suelo", "SM_Env_Hell_Circle_01" };
+var wallKeys = new[] { "Muros", "Pilares" };
+var ceilKeys = new[] { "Techos", "Vigas" };
+int ok = 0, skipped = 0, torches = 0; var skips = new Dictionary<string, int>();
+foreach (var line in System.IO.File.ReadAllLines(planPath)) {
+  if (line.Length == 0) continue;
+  var f = line.Split('|'); GameObject go = null; string col = "1", mat = "-";
+  if (f[0] == "A") {
+    go = make(f[1], f[2]);
+    go.transform.rotation = Quaternion.Euler(F(f[6]), F(f[7]), F(f[8])); go.transform.localScale = Vector3.one * F(f[9]);
+    go.transform.position = new Vector3(F(f[3]), F(f[4]), F(f[5])); col = f[10]; mat = f[11];
+  } else if (f[0] == "F") {
+    var p = new Vector3(F(f[3]), 2.2f, F(f[4])); var h = hit(p, Vector3.down, 3f, floorKeys);
+    if (h == null) { skipped++; skips["F"] = (skips.ContainsKey("F") ? skips["F"] : 0) + 1; continue; }
+    go = make(f[1], f[2]); go.transform.rotation = Quaternion.Euler(0, F(f[5]), 0); go.transform.localScale = Vector3.one * F(f[6]);
+    go.transform.position = new Vector3(p.x, h.Value.point.y + F(f[7]), p.z); col = f[8]; mat = f[9];
+  } else if (f[0] == "C") {
+    var p = new Vector3(F(f[3]), 1.0f, F(f[4])); var h = hit(p, Vector3.up, 3f, ceilKeys);
+    if (h == null) { skipped++; skips["C"] = (skips.ContainsKey("C") ? skips["C"] : 0) + 1; continue; }
+    float s = F(f[6]);
+    go = make(f[1], f[2]); go.transform.rotation = Quaternion.Euler(0, F(f[5]), 0); go.transform.localScale = Vector3.one * s;
+    go.transform.position = new Vector3(p.x, h.Value.point.y - F(f[7]) * s, p.z); col = f[8]; mat = f[9];
+  } else if (f[0] == "W") {
+    var linePt = new Vector3(F(f[3]), F(f[7]), F(f[4])); var nrm = new Vector3(F(f[5]), 0, F(f[6])); var tan = new Vector3(-nrm.z, 0, nrm.x);
+    var o = linePt + nrm * 2.0f + tan * F(f[8]);
+    var h = hit(o, -nrm, 2.6f, wallKeys);
+    if (h == null) { skipped++; skips["W"] = (skips.ContainsKey("W") ? skips["W"] : 0) + 1; continue; }
+    float s = F(f[9]);
+    go = make(f[1], f[2]); go.transform.rotation = Quaternion.LookRotation(nrm, Vector3.up); go.transform.localScale = Vector3.one * s;
+    go.transform.position = h.Value.point + nrm * (-F(f[10]) * s + 0.01f); col = f[11]; mat = f[12];
+    if (f[13] != "-") {
+      var fp = f[13].Split(','); var local = new Vector3(F(fp[0]), F(fp[1]), F(fp[2]));
+      var fx = (GameObject)PrefabUtility.InstantiatePrefab(fire, go.transform); fx.transform.localPosition = local; fx.transform.localRotation = Quaternion.identity; fx.transform.localScale = Vector3.one / s * 1.2f; fx.name = "Fuego";
+      var lg = new GameObject("Luz_Antorcha"); lg.transform.SetParent(go.transform, false); lg.transform.localPosition = local + new Vector3(0, 0.15f, 0.15f);
+      var L = lg.AddComponent<Light>(); L.type = LightType.Point; L.color = new Color(1f, 0.52f, 0.22f); L.intensity = 2.2f; L.range = 7.5f; L.shadows = LightShadows.None;
+      torches++;
+    }
+  }
+  if (go != null) { go.name = System.IO.Path.GetFileNameWithoutExtension(f[1]).Replace("SM_", ""); finish(go, col, mat); ok++; }
+}
+cols.SetActive(true);
+// el anillo de la entrada no debe ser estatico para no fusionar sus cadenas con el suelo
+var sc = UnityEngine.SceneManagement.SceneManager.GetActiveScene(); EditorSceneManager.MarkSceneDirty(sc); EditorSceneManager.SaveScene(sc);
+var sk = ""; foreach (var kv in skips) sk += kv.Key + ":" + kv.Value + " ";
+return "colocados=" + ok + " omitidos=" + skipped + " (" + sk + ") antorchas=" + torches;

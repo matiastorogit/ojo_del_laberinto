@@ -1,0 +1,234 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &503811251236344928
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2508988360119687327}
+    m_Modifications:
+    - target: {fileID: 185350, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_Name
+      value: CimitarraOrca
+      objectReference: {fileID: 0}
+    - target: {fileID: 185350, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 64214549082379724, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+--- !u!4 &503811251236676752 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 471280, guid: 3d9fbbf00316ffc4485e2dc40e59aa93, type: 3}
+  m_PrefabInstance: {fileID: 503811251236344928}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &3340365786847192545
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1658686339180270801, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_Size.x
+      value: 0.1327961
+      objectReference: {fileID: 0}
+    - target: {fileID: 1658686339180270801, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_Size.z
+      value: 0.2150129
+      objectReference: {fileID: 0}
+    - target: {fileID: 1658686339180270801, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_Center.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: danio
+      value: 25
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: nombre
+      value: Cimitarra Orca
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: descripcion
+      value: "Esta cimitarra fue forjada por elfos corrputos capturados por los orcos
+        del Se\xF1or Oscuro cuando se estaba comiendo un completo."
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: audioItem.Reference
+      value: 
+      objectReference: {fileID: 6418180475301049370, guid: 0040f1546282c404a834d91c0341bf4e, type: 2}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 3496519959189781758}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 3496519959189781758}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetDanioActivo
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: SetDanioActivo
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: DemoArma, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: DemoArma, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alActivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: eventos.alDesactivarItem.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 15.13119
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.03229
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.5077
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2878289156100682125, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6647076097720692051, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      propertyPath: m_Name
+      value: CimitarraOrca
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 903793485648444798, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 503811251236676752}
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+--- !u!4 &2508988360119687327 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 903793485648444798, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+  m_PrefabInstance: {fileID: 3340365786847192545}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &3496519959189781758 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2224073001978353951, guid: d1398f6d547cdf0418503550d158fc78, type: 3}
+  m_PrefabInstance: {fileID: 3340365786847192545}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80722ffdc86b57845b501d44716e071c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'

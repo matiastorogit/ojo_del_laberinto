@@ -1,0 +1,856 @@
+fileFormatVersion: 2
+guid: 02b5860000ac7014b99e9c030677215b
+AssetOrigin:
+  serializedVersion: 1
+  productId: 274888
+  packageName: One_Eye_Monster
+  packageVersion: 1.0
+  assetPath: Assets/Garshasp/One_Eye_Monster/Model/One_Eye.fbx
+  uploadId: 758064
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: DEF-spine
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-shin.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-shin.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-spine.001
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-spine.002
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-spine.004
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-spine.006
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-shoulder.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-shoulder.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-upper_arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-upper_arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-forearm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-forearm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-toe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-toe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.01.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.02.L
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.03.L
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.01.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.02.L
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.03.L
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.01.L
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.02.L
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.03.L
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.01.L
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.02.L
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.03.L
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.01.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.02.R
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-thumb.03.R
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.01.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.02.R
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_index.03.R
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.01.R
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.02.R
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_middle.03.R
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.01.R
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.02.R
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-f_ring.03.R
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: DEF-spine.003
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: One_Eye(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Eye_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0.00001342736, y: 2.992787, z: 0.08984381}
+      rotation: {x: -0.00000003774895, y: 0, z: -0, w: 1}
+      scale: {x: 0.1265818, y: 0.12658185, z: 0.12658185}
+    - name: Horn_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0.2128762, y: 2.875834, z: 0.054749817}
+      rotation: {x: -0.7071069, y: 0, z: 0, w: 0.7071067}
+      scale: {x: 0.1265818, y: 0.12658185, z: 0.12658185}
+    - name: Low_Poly.001
+      parentName: One_Eye(Clone)
+      position: {x: -0, y: 1.6634624, z: 0}
+      rotation: {x: -0.1660399, y: 0, z: -0, w: 0.98611903}
+      scale: {x: 0.1265818, y: 0.12658183, z: 0.12658183}
+    - name: Pants_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0, y: 0.04237574, z: 0.38149518}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Teeth_Down_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0.015599882, y: 2.7346597, z: 0.17029895}
+      rotation: {x: -0.657562, y: -0.043712992, z: -0.16292863, w: 0.7342722}
+      scale: {x: 0.1265818, y: 0.12658183, z: 0.12658185}
+    - name: Teeth_Top_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0.016263876, y: 2.8880801, z: 0.14496273}
+      rotation: {x: 0.044698928, y: 0.706598, z: -0.70397574, w: 0.056031}
+      scale: {x: 0.12658177, y: 0.12658182, z: 0.12658183}
+    - name: Tongue_Lp.001
+      parentName: One_Eye(Clone)
+      position: {x: -0.00001342736, y: 2.767143, z: 0.07469704}
+      rotation: {x: -0.6706772, y: 0, z: -0, w: 0.74174935}
+      scale: {x: 0.1265818, y: 0.12658183, z: 0.12658183}
+    - name: rig_deform
+      parentName: One_Eye(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine
+      parentName: rig_deform
+      position: {x: -9.529121e-22, y: 0.1210171, z: 1.4718556}
+      rotation: {x: 0.6647056, y: -0.000000089061885, z: -0.000000079239044, w: 0.7471054}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine.001
+      parentName: DEF-spine
+      position: {x: -1.7763573e-15, y: 0.35510457, z: -0.000000007450581}
+      rotation: {x: 0.11964418, y: 0.00000011835293, z: -0.0000000142626995, w: 0.99281687}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: DEF-spine.002
+      parentName: DEF-spine.001
+      position: {x: 6.1790685e-22, y: 0.32693893, z: -0.000000022351742}
+      rotation: {x: -0.13887085, y: 8.3698426e-15, z: -1.12351095e-17, w: 0.9903105}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine.003
+      parentName: DEF-spine.002
+      position: {x: -1.5881868e-22, y: 0.12220775, z: 0}
+      rotation: {x: 0.063364, y: -0.000000118969744, z: -0.000000007553568, w: 0.9979905}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine.004
+      parentName: DEF-spine.003
+      position: {x: 1.7763573e-15, y: 0.28742272, z: -0.000000022351742}
+      rotation: {x: 0.20173784, y: 5.0111155e-15, z: -0.000000048098027, w: 0.97943956}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: DEF-spine.005
+      parentName: DEF-spine.004
+      position: {x: -5.275216e-15, y: 0.09874874, z: 0.000000052154064}
+      rotation: {x: 0.0043282323, y: 0.000000119207115, z: -5.159807e-10, w: 0.99999064}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-spine.006
+      parentName: DEF-spine.005
+      position: {x: 8.4703295e-21, y: 0.09925382, z: -0.000000067055225}
+      rotation: {x: -0.1919792, y: 1.0424382e-12, z: 1.8537532e-13, w: 0.981399}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-shoulder.L
+      parentName: DEF-spine.003
+      position: {x: -0.027312666, y: 0.13617831, z: 0.24711789}
+      rotation: {x: -0.5159287, y: 0.4099546, z: 0.35992485, w: 0.6604611}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999998}
+    - name: DEF-upper_arm.L
+      parentName: DEF-shoulder.L
+      position: {x: 0.10376826, y: 0.5714472, z: 0.023327181}
+      rotation: {x: 0.05177519, y: -0.57376844, z: 0.21930732, w: 0.78740937}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: DEF-upper_arm.L.001
+      parentName: DEF-upper_arm.L
+      position: {x: 0.000000029802322, y: 0.33071494, z: -0.000000014901161}
+      rotation: {x: -0.00000018699214, y: -0.000000111758716, z: 0.00000026109774, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999976}
+    - name: DEF-forearm.L
+      parentName: DEF-upper_arm.L.001
+      position: {x: -0.000000033527613, y: 0.3307159, z: -0.000000029802322}
+      rotation: {x: -0.000000006722856, y: 0.00000014156099, z: 0.0000002790693, w: 1}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: DEF-forearm.L.001
+      parentName: DEF-forearm.L
+      position: {x: 0.00000012293458, y: 0.25832474, z: 0.000000014901161}
+      rotation: {x: 0.00000014528634, y: 0.00000007264316, z: -0.000000074505806, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: DEF-hand.L
+      parentName: DEF-forearm.L.001
+      position: {x: -0.000000033760443, y: 0.25832513, z: 0.000000045634806}
+      rotation: {x: -0.050390832, y: -0.00051074714, z: 0.13454251, w: 0.9896256}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: DEF-palm.01.L
+      parentName: DEF-hand.L
+      position: {x: -0.021193478, y: 0.10785827, z: 0.026500419}
+      rotation: {x: 0.005699755, y: 0.9092942, z: 0.20473263, w: -0.36226532}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: DEF-f_index.01.L
+      parentName: DEF-palm.01.L
+      position: {x: -0.000000029802322, y: 0.18465213, z: 0.000000022351742}
+      rotation: {x: 0.033264987, y: 0.012519856, z: -0.027631173, w: 0.9989861}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: DEF-f_index.02.L
+      parentName: DEF-f_index.01.L
+      position: {x: -0.000000007450581, y: 0.118298694, z: 0.000000014901161}
+      rotation: {x: 0.2785513, y: -0.00679003, z: 0.023405632, w: 0.96011215}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: DEF-f_index.03.L
+      parentName: DEF-f_index.02.L
+      position: {x: -0.000000115484, y: 0.08599703, z: -0.00000008940697}
+      rotation: {x: 0.13273737, y: -0.0008772607, z: -0.041751135, w: 0.99027115}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-thumb.01.L
+      parentName: DEF-palm.01.L
+      position: {x: 0.023830112, y: -0.043990545, z: -0.006224187}
+      rotation: {x: -0.15616275, y: -0.4712812, z: -0.4250918, w: 0.75683826}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: DEF-thumb.02.L
+      parentName: DEF-thumb.01.L
+      position: {x: -0.000000052154064, y: 0.12785152, z: -0.000000026077032}
+      rotation: {x: 0.2989319, y: -0.0062639574, z: 0.01999379, w: 0.95404446}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-thumb.03.L
+      parentName: DEF-thumb.02.L
+      position: {x: 0.00000009685755, y: 0.13731469, z: 0.000000059604645}
+      rotation: {x: 0.025777368, y: -0.00008606483, z: -0.038536154, w: 0.9989247}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-palm.02.L
+      parentName: DEF-hand.L
+      position: {x: 0.026972363, y: 0.1132657, z: -0.017294426}
+      rotation: {x: 0.10067629, y: 0.93922114, z: 0.15913534, w: -0.2870608}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1.0000001}
+    - name: DEF-f_middle.01.L
+      parentName: DEF-palm.02.L
+      position: {x: 0.000000044703484, y: 0.20096979, z: 0.00000022351742}
+      rotation: {x: 0.24132234, y: 0.21668226, z: -0.018266601, w: 0.94576883}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: DEF-f_middle.02.L
+      parentName: DEF-f_middle.01.L
+      position: {x: 0.000000044703484, y: 0.10513784, z: -0.00000015646219}
+      rotation: {x: 0.13184816, y: 0.0008238681, z: -0.0061898674, w: 0.9912503}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: DEF-f_middle.03.L
+      parentName: DEF-f_middle.02.L
+      position: {x: 0.000000044703484, y: 0.08925208, z: -0.00000011175871}
+      rotation: {x: 0.13110317, y: 0.00018202288, z: 0.011003722, w: 0.9913077}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: DEF-palm.03.L
+      parentName: DEF-hand.L
+      position: {x: 0.05555301, y: 0.12661655, z: -0.071232885}
+      rotation: {x: -0.11777204, y: -0.7893998, z: -0.09731666, w: 0.59456474}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: DEF-f_ring.01.L
+      parentName: DEF-palm.03.L
+      position: {x: 0.000000055879354, y: 0.15300494, z: 0.00000002636807}
+      rotation: {x: 0.25659144, y: -0.11850112, z: 0.028178342, w: 0.958814}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: DEF-f_ring.02.L
+      parentName: DEF-f_ring.01.L
+      position: {x: 0.000000055879354, y: 0.10487637, z: 0}
+      rotation: {x: 0.18879595, y: -0.0039025638, z: 0.020295627, w: 0.9817988}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-f_ring.03.L
+      parentName: DEF-f_ring.02.L
+      position: {x: 0.000000033527613, y: 0.08326587, z: -0.0000001094304}
+      rotation: {x: 0.13361725, y: -0.00064685097, z: -0.036162242, w: 0.99037284}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: DEF-shoulder.R
+      parentName: DEF-spine.003
+      position: {x: 0.027312774, y: 0.13617831, z: 0.24711788}
+      rotation: {x: -0.51592875, y: -0.4099545, z: -0.3599247, w: 0.6604613}
+      scale: {x: 0.9999999, y: 1, z: 0.9999998}
+    - name: DEF-upper_arm.R
+      parentName: DEF-shoulder.R
+      position: {x: -0.103768334, y: 0.57144713, z: 0.023327177}
+      rotation: {x: 0.05177474, y: 0.57376856, z: -0.21930741, w: 0.7874093}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: DEF-upper_arm.R.001
+      parentName: DEF-upper_arm.R
+      position: {x: 0.000000048428774, y: 0.33071527, z: 0}
+      rotation: {x: 4.947652e-10, y: -0.00000010989608, z: 0.00000024517797, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: DEF-forearm.R
+      parentName: DEF-upper_arm.R.001
+      position: {x: 0.000000048428774, y: 0.3307152, z: 0.000000029802322}
+      rotation: {x: 0.00000027145134, y: -0.000000068917885, z: -0.00000020978774, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: DEF-forearm.R.001
+      parentName: DEF-forearm.R
+      position: {x: -0.000000113621354, y: 0.25832498, z: 0.000000067055225}
+      rotation: {x: 0.0000000037252903, y: 0.00000010244548, z: -0.00000001490116, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: DEF-hand.R
+      parentName: DEF-forearm.R.001
+      position: {x: -0.00000013038516, y: 0.25832486, z: -0.00000007916242}
+      rotation: {x: -0.05039202, y: 0.00051064254, z: -0.1345442, w: 0.9896253}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: DEF-palm.01.R
+      parentName: DEF-hand.R
+      position: {x: 0.021193612, y: 0.107857905, z: 0.026500508}
+      rotation: {x: -0.0056999377, y: 0.90929437, z: 0.20473257, w: 0.3622649}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: DEF-f_index.01.R
+      parentName: DEF-palm.01.R
+      position: {x: -0.000000037252903, y: 0.18465221, z: -0.00000014156103}
+      rotation: {x: 0.03326499, y: -0.012519866, z: 0.027631303, w: 0.9989861}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: DEF-f_index.02.R
+      parentName: DEF-f_index.01.R
+      position: {x: 0.000000022351742, y: 0.11829873, z: 0.00000008195639}
+      rotation: {x: 0.27855173, y: 0.006789938, z: -0.023405628, w: 0.96011204}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: DEF-f_index.03.R
+      parentName: DEF-f_index.02.R
+      position: {x: 0.000000063329935, y: 0.085997, z: 0.000000014901161}
+      rotation: {x: 0.13273683, y: 0.00087720976, z: 0.041750785, w: 0.9902712}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: DEF-thumb.01.R
+      parentName: DEF-palm.01.R
+      position: {x: -0.023830071, y: -0.043990824, z: -0.0062239245}
+      rotation: {x: -0.15616259, y: 0.4712811, z: 0.4250921, w: 0.7568382}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: DEF-thumb.02.R
+      parentName: DEF-thumb.01.R
+      position: {x: 0.000000014901161, y: 0.12785168, z: -0.0000000037252903}
+      rotation: {x: 0.29893193, y: 0.006263904, z: -0.019993948, w: 0.9540444}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: DEF-thumb.03.R
+      parentName: DEF-thumb.02.R
+      position: {x: -0.00000009685755, y: 0.13731489, z: -0.000000044703484}
+      rotation: {x: 0.025777284, y: 0.00008602757, z: 0.038536143, w: 0.9989247}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-palm.02.R
+      parentName: DEF-hand.R
+      position: {x: -0.026972532, y: 0.113265105, z: -0.017294131}
+      rotation: {x: -0.10067668, y: 0.9392212, z: 0.15913512, w: 0.28706053}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: DEF-f_middle.01.R
+      parentName: DEF-palm.02.R
+      position: {x: -0.00000008940697, y: 0.2009696, z: 0.000000059604645}
+      rotation: {x: 0.24132258, y: -0.21668218, z: 0.018266648, w: 0.9457688}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: DEF-f_middle.02.R
+      parentName: DEF-f_middle.01.R
+      position: {x: -0.000000044703484, y: 0.105137885, z: 0.00000013783574}
+      rotation: {x: 0.13184822, y: -0.00082380767, z: 0.006189904, w: 0.9912503}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999998}
+    - name: DEF-f_middle.03.R
+      parentName: DEF-f_middle.02.R
+      position: {x: -0.000000029802322, y: 0.089251995, z: 0.000000022351742}
+      rotation: {x: 0.13110316, y: -0.00018209463, z: -0.011003662, w: 0.9913077}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1}
+    - name: DEF-palm.03.R
+      parentName: DEF-hand.R
+      position: {x: -0.055553377, y: 0.12661596, z: -0.07123267}
+      rotation: {x: -0.11777226, y: 0.78940016, z: 0.09731656, w: 0.5945642}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: DEF-f_ring.01.R
+      parentName: DEF-palm.03.R
+      position: {x: 0.000000029802322, y: 0.15300499, z: 0.000000007683411}
+      rotation: {x: 0.25659162, y: 0.11850106, z: -0.028178276, w: 0.958814}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-f_ring.02.R
+      parentName: DEF-f_ring.01.R
+      position: {x: 0.0000000055879354, y: 0.1048763, z: -0.000000049360096}
+      rotation: {x: 0.18879594, y: 0.003902545, z: -0.02029566, w: 0.9817988}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: DEF-f_ring.03.R
+      parentName: DEF-f_ring.02.R
+      position: {x: -0.000000031664968, y: 0.083265856, z: 0.00000006752089}
+      rotation: {x: 0.13361664, y: 0.00064681674, z: 0.036162034, w: 0.99037296}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-breast.L
+      parentName: DEF-spine.003
+      position: {x: -0.360289, y: -0.16157414, z: 0.06406676}
+      rotation: {x: 0.0000001471826, y: 0.69693637, z: 0.717133, w: -0.00000008208452}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: DEF-breast.R
+      parentName: DEF-spine.003
+      position: {x: 0.360289, y: -0.16157414, z: 0.064066574}
+      rotation: {x: 0.0000001471826, y: 0.69693637, z: 0.717133, w: -0.00000008208452}
+      scale: {x: 1, y: 0.9999998, z: 0.9999998}
+    - name: DEF-pelvis.L
+      parentName: DEF-spine
+      position: {x: -0.000000006975304, y: 0.000000045634806, z: -0.000000067055225}
+      rotation: {x: -0.055298723, y: 0.7275096, z: 0.42616445, w: 0.5348417}
+      scale: {x: 1, y: 1, z: 1}
+    - name: DEF-pelvis.R
+      parentName: DEF-spine
+      position: {x: 0.00000001523135, y: 0.000000041909516, z: -0.000000029802326}
+      rotation: {x: -0.055298854, y: -0.7275095, z: -0.42616448, w: 0.53484184}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: DEF-thigh.L
+      parentName: DEF-spine
+      position: {x: -0.2579522, y: 0.14828116, z: -0.045013625}
+      rotation: {x: 0.9643228, y: -0.015071969, z: 0.25823766, w: -0.056282677}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: DEF-thigh.L.001
+      parentName: DEF-thigh.L
+      position: {x: 0.000000044703484, y: 0.3765255, z: -0.00000014901161}
+      rotation: {x: -0.00000010058284, y: -0.0000006603077, z: 0.00000001024455, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1.0000001}
+    - name: DEF-shin.L
+      parentName: DEF-thigh.L.001
+      position: {x: -0.000000029802322, y: 0.37652558, z: -0.000000044703484}
+      rotation: {x: -0.000000093132215, y: -0.00000072282256, z: 0.000000025145692, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.9999999}
+    - name: DEF-shin.L.001
+      parentName: DEF-shin.L
+      position: {x: -0.000000029802322, y: 0.31856662, z: 0.000000014901161}
+      rotation: {x: 0.000000079995395, y: -0.00000019278374, z: 0.000000017357406, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: DEF-foot.L
+      parentName: DEF-shin.L.001
+      position: {x: 0.000000033527613, y: 0.31856617, z: -0.000000022351742}
+      rotation: {x: -0.6914149, y: -0.124977544, z: -0.16118342, w: 0.69306993}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: DEF-toe.L
+      parentName: DEF-foot.L
+      position: {x: 0.000000005223683, y: 0.40394711, z: -0.000000081025064}
+      rotation: {x: -0.085477784, y: 0.9963295, z: -0.0045838756, w: -0.0002973038}
+      scale: {x: 1.0000001, y: 0.99999976, z: 1}
+    - name: DEF-thigh.R
+      parentName: DEF-spine
+      position: {x: 0.25795212, y: 0.14828104, z: -0.04501378}
+      rotation: {x: 0.9643225, y: 0.015071965, z: -0.25823897, w: -0.05628276}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: DEF-thigh.R.001
+      parentName: DEF-thigh.R
+      position: {x: -0.000000029802322, y: 0.37652543, z: -0.00000023841858}
+      rotation: {x: -0.000000115483985, y: 0.0000010607763, z: -0.000000029802317, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: DEF-shin.R
+      parentName: DEF-thigh.R.001
+      position: {x: -0, y: 0.3765256, z: -0.00000010430813}
+      rotation: {x: -0.00000014528645, y: 0.000001237553, z: 0.000000094994874, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: DEF-shin.R.001
+      parentName: DEF-shin.R
+      position: {x: 0.000000022351742, y: 0.31856617, z: -0.000000044703484}
+      rotation: {x: -0.00000005392097, y: 0.0000003501773, z: -0.000000033926604, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: DEF-foot.R
+      parentName: DEF-shin.R.001
+      position: {x: -0, y: 0.3185661, z: 0}
+      rotation: {x: -0.6914148, y: 0.12497738, z: 0.16118349, w: 0.6930702}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: DEF-toe.R
+      parentName: DEF-foot.R
+      position: {x: 0.0000000015038495, y: 0.40394688, z: 0.000000055879354}
+      rotation: {x: 0.085477576, y: 0.9963295, z: -0.00458726, w: 0.0003373359}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
